@@ -1,0 +1,5 @@
+outs:
+- md5: 012c1836bfcd28fcc1851e9d67244fcc
+  size: 701593
+  hash: md5
+  path: heart_model.pkl
