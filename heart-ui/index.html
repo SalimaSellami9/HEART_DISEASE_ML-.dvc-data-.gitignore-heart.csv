@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Heart Disease Prediction</h1>
+    </header>
+
+    <main>
+        <section class="controls">
+            <h2>Sélection du modèle</h2>
+            <select id="model-select">
+                <option value="rf">Random Forest</option>
+                <option value="svm">SVM</option>
+                <option value="knn">KNN</option>
+                <option value="lr">Logistic Regression</option>
+                <option value="nn">Neural Network</option>
+            </select>
+
+            <h2>Dataset</h2>
+            <input type="file" id="dataset-upload" accept=".csv">
+            
+            <div class="buttons">
+                <button id="train-btn">Entraîner</button>
+                <button id="predict-btn">Prédire</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <h2>Résultats</h2>
+            <div id="metrics">
+                <p>Accuracy: --</p>
+                <p>F1-score: --</p>
+            </div>
+            <div id="charts">
+
+                <p>Graphiques à venir...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Heart Disease ML Project</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
